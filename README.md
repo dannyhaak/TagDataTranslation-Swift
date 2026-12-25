@@ -15,7 +15,7 @@ https://github.com/dannyhaak/TagDataTranslation-Swift
 Or add it to your `Package.swift`:
 
 ```swift
-.package(url: "https://github.com/dannyhaak/TagDataTranslation-Swift.git", from: "4.0.2")
+.package(url: "https://github.com/dannyhaak/TagDataTranslation-Swift.git", from: "4.1.0")
 ```
 
 It needs iOS 15 or later. On a Mac with Apple silicon it also works in the simulator.
@@ -26,7 +26,7 @@ It needs iOS 15 or later. On a Mac with Apple silicon it also works in the simul
 import TagDataTranslation
 
 let engine = TDTEngine()
-let binary = TDTEngine.hexToBinary("30340242201d8840009efdf7")
+let binary = try TDTEngine.hexToBinary("30340242201d8840009efdf7")
 let uri = try engine.translate(binary, to: "PURE_IDENTITY", params: "tagLength=96")
 // urn:epc:id:sgtin:0037000.030241.10419703
 ```
